@@ -9,7 +9,7 @@ Right now I'm reading _Designing Data-Intensive Applications_ (DDIA, 2nd edition
 | Week | Topic | Notes | Blog post |
 |---|---|---|---|
 | 0 | Warm-up: reliability (DDIA) | — | [Faults aren't failures](https://www.amratallah.space/blog/ddia-reliability-faults-are-not-failures) |
-| 1 | DDIA ch. 1: trade-offs in data systems architecture | [week-01](week-01/) | [OLTP, OLAP, and the source of truth](https://www.amratallah.space/blog/ddia-oltp-olap-source-of-truth) |
+| 1 | DDIA ch. 1: trade-offs in data systems architecture | [week-01](week-01/) | [OLTP, OLAP, and the source of truth](https://www.amratallah.space/blog/ddia-oltp-olap-source-of-truth) · [Why the average lies](https://www.amratallah.space/blog/ddia-performance-timelines-percentiles) |
 
 ## How each week is organised
 
